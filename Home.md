@@ -4,6 +4,10 @@
 
 Здесь — всё про приложение и дизайн. ТЗ, общие правила команды, встречи и итоги спринтов — в [wiki backend](https://github.com/study-ai-assistant/backend/wiki).
 
+## Проверка приложения
+
+По подтверждению команды от 24 ноября 2026 года приложение успешно проверено на realme Артёма и Honor Глеба. Установка, запуск, работа с сервером и сценарии обработки материалов пройдены. Подробности — на странице [Тестирование](Тестирование).
+
 ## Ссылки
 
 | Что | Где |
@@ -12,7 +16,7 @@
 | Репозиторий mobile | [study-ai-assistant/mobile](https://github.com/study-ai-assistant/mobile) |
 | Репозиторий backend | [study-ai-assistant/backend](https://github.com/study-ai-assistant/backend) |
 | Wiki backend | [Wiki backend](https://github.com/study-ai-assistant/backend/wiki) |
-| Макеты Figma | https://www.figma.com/files/team/1694800261717735751/folder/675075499?fuid=1694797516314601758 |
+| Макеты Figma | [Актуальные макеты](https://www.figma.com/design/mfGaM00iqFy7L5DzTJn1K2/?node-id=1-2) |
 
 ## Страницы
 
